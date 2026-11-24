@@ -1,0 +1,36 @@
+# ==========================================
+# GitHub Ignore Configuration
+# ==========================================
+
+# 1. Dependency Directories (Heavy files, never commit to Git)
+node_modules/
+portfolio/node_modules/
+*/node_modules/
+
+# 2. Local Builds & Caches
+dist/
+portfolio/dist/
+.vite/
+.parcel-cache/
+
+# 3. Security & Private Keys (CRITICAL: Never upload to GitHub)
+CLAVE API.txt
+*CLAVE*
+*.key
+*.token
+.env
+.env.*
+!.env.example
+
+# 4. Operating System & Editor Files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+*.log
+.vscode/
+.idea/
+
+# 5. Local Scripts
+*.bat
